@@ -1,3 +1,6 @@
 [submodule "lib/MeshCore"]
 	path = lib/MeshCore
 	url = https://github.com/meshcore-dev/MeshCore.git
+[submodule "lib/PubSubClient"]
+	path = lib/PubSubClient
+	url = https://github.com/knolleary/pubsubclient.git
